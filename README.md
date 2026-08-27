@@ -1,10 +1,10 @@
-# Olá! Eu sou [wandryl pereira] 👋
+# Olá! Eu sou Wandryl pereira 👋
 
 
 
 ### 👨‍💻 Quem sou eu
 
-Sou um [Sua Profissão, ex: Desenvolvedor Front-end / Estudante de análise e desenvolvimento de sistemas]. Atualmente, estou focado em aprimorar minhas habilidades em [área de estudo atual] e sempre em busca de novos desafios!
+Sou um Estudante de análise e desenvolvimento de sistemas. Atualmente, estou focado em aprimorar minhas habilidades em área de estudo atual e sempre em busca de novos desafios!
 
 
 
@@ -20,24 +20,17 @@ Sou um [Sua Profissão, ex: Desenvolvedor Front-end / Estudante de análise e de
 
 
 
-### 🚀 Projetos em Destaque
-
-*  [Nome do Projeto 1](link) - Breve descrição do que foi feito e tecnologias usadas.
-
-*  [Nome do Projeto 2](link) - Breve descrição do que foi feito e tecnologias usadas.
-
-
 
 ### 📫 Como me encontrar
 
-[![E-mail](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:wandrylpereira827@gmail.com)](mailto:wandrylpereira827@gmail.com)
+[![E-mail](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:seuemail@email.com)](mailto:wandrylpereira827@gmail.com)
 
-[![LinkedIn](www.linkedin.com/in/wandrylpereira)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/seuperfil)](https://www.linkedin.com/in/wandrylpereira/)
 
-[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white&link=https://wa.me/seunumerodecelular)](https://wa.me/seunumerodecelular)
+[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white&link=https://wa.me/seunumerodecelular)](https://wa.me/11983537674)
 
-[![Dev.to](https://dev.to/wandrylpereira)
+[![Dev.to](https://img.shields.io/badge/-Dev.to-0A0A0A?style=flat-square&logo=dev.to&logoColor=white&link=https://dev.to/seuperfil)](https://dev.to/wandrylpereira)
 
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/wandryl011)](https://instagram.com/wandryl011)
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/seuperfil)](https://instagram.com/wandryl011)
 
 
