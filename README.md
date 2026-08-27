@@ -10,13 +10,13 @@ Sou um Estudante de análise e desenvolvimento de sistemas. Atualmente, estou fo
 
 ### 🛠️ Linguagens e Ferramentas
 
-*  **Front-end:** HTML, CSS, JavaScript, React
+*  **Front-end:** HTML e CSS
 
-*  **Back-end:** Python, Node.js
+*  **Back-end:** Python
 
 *  **Design:** Figma
 
-*  **Outros:** Git, Metodologias Ágeis
+*  **Outros:** Git
 
 
 
